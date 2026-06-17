@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-orange: #E8580E;
+  --brand-dark: #1A1A1A;
+  --brand-white: #FAF8F5;
+  --brand-muted: #6B6B6B;
+}
+
+body {
+  background-color: var(--brand-white);
+  color: var(--brand-dark);
+}
